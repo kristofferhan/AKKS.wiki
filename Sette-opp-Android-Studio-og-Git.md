@@ -1,3 +1,1 @@
-Welcome to the AKKS wiki!
-
-
+1. VCS i Android Studio -> 
