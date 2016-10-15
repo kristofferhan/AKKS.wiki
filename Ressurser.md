@@ -1,4 +1,4 @@
-* [CodePath Android](http://guides.codepath.com/android)
+* [CodePath Android Cliffnotes](http://guides.codepath.com/android) _Dekker veldig mye!_
 * [Android Developers](https://developer.android.com/index.html)
 * [Material Design](https://material.google.com/)
 * [Reddit: AndroidDev Wiki](https://www.reddit.com/r/androiddev/wiki/index#wiki_faq)
