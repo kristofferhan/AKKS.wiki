@@ -2,7 +2,7 @@
 * [Material Design](https://material.google.com/)
 * [Reddit: AndroidDev Wiki](https://www.reddit.com/r/androiddev/wiki/index#wiki_faq)
 
-# Tutorials
+## Tutorials
 ### Generelt
 * [Android Basics: Multi-screen Apps](https://www.udacity.com/course/android-basics-multi-screen-apps--ud839)
 
